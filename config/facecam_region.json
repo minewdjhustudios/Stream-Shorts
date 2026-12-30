@@ -1,0 +1,19 @@
+{
+  "source_resolution": [
+    1920,
+    1080
+  ],
+  "x": 0,
+  "y": 0,
+  "width": 933,
+  "height": 508,
+  "face_ref": null,
+  "game": null,
+  "insets": {
+    "top": 0,
+    "bottom": 48,
+    "left": 0,
+    "right": 0
+  },
+  "profiles": []
+}

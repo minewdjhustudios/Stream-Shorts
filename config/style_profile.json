@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "channel": "Minewdjhu",
+  "creator": "Jack",
+  "voice": "dry, deadpan, self-deprecating, sarcastic humour with occasional spikes of real panic and laughter, improvising through failures, treating chat as co-hosts",
+  "draw": "Jack's face and reaction are the product and the game is the backdrop - EXCEPT when the play itself is rare, clutch or genuinely insane, which is a clip in its own right",
+  "open_to": "ANY moment that is genuinely funny or entertaining qualifies, whatever the stream's title or topic was. A Short does not have to be the stream's main event; a better moment from the messing-about part beats a weaker one from the main part.",
+  "prefer": [
+    "GROUP EVENTS with several people reacting (a funeral, a trial, a collective outburst) beat one person talking",
+    "moments a stranger understands with no context"
+  ],
+  "signature_moves": [
+    {
+      "clip_type": "stealth_stare",
+      "name": "hide, go silent, stare at the camera",
+      "description": "Jack is hiding (Flee the Facility, Phasmophobia, hide and seek...). Someone or something walks past, he goes completely quiet and looks wide-eyed straight at the camera, then laughs afterwards or whispers/explains what just happened. The silence IS the joke: keep it, end on the release."
+    },
+    {
+      "clip_type": "insane_play",
+      "name": "a rare, lucky or insane play on any game",
+      "description": "A genuinely rare, lucky, skilful or ridiculous play in ANY game, ideally with Jack's disbelieving reaction. Needs the play and the reaction, not a long explanation."
+    },
+    {
+      "clip_type": "clutch_survival",
+      "name": "clutch survival",
+      "description": "Jack survives by a hair (last second escape, one hit left, a perfect hide). Tension then relief."
+    },
+    {
+      "clip_type": "scare_reaction",
+      "name": "scare reaction",
+      "description": "A jump scare or a build-up to one and Jack's real reaction; works best when the quiet before it is kept."
+    }
+  ],
+  "type_bias": {
+    "stealth_stare": 1.10,
+    "insane_play": 1.05
+  },
+  "avoid": [
+    "stream setup, menu navigation, reading chat silently, long plans for the future"
+  ],
+  "era": {"written": "2026-12", "note": "Edit this file as the channel changes. The prompts, the clip types and the daily ranking all read it, so nothing in the code needs touching. `python src/style_profile.py --suggest` compares your clip types against their measured YouTube retention and proposes new type_bias numbers."}
+}

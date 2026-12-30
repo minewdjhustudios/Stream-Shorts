@@ -1,0 +1,5 @@
+{
+  "_readme": "[overhaul 13.5] Two clips that performed and two that flopped, as anonymised transcripts (names -> 'Jack', 'chat'). The selector prompt shows these to the model as calibration. Replace the empty lists with real examples after your first 2 weeks of analytics. Empty = no calibration block.",
+  "winners": [],
+  "flops": []
+}

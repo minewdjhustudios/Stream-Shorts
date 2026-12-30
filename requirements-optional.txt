@@ -1,0 +1,5 @@
+# Optional quality upgrades (overhaul guide). Install AFTER requirements.txt, then run: python src\download_models.py
+# mediapipe pulls in opencv-contrib-python, which can clash with opencv-python-headless. If face detection breaks afterwards run:
+#   python -m pip uninstall -y opencv-contrib-python opencv-python opencv-python-headless
+#   python -m pip install "opencv-python-headless<5"  mediapipe --no-deps   (then re-run the harness)
+mediapipe

@@ -1,0 +1,5 @@
+{
+  "_readme": "[overhaul 17] Label ~40 moments: python src\\eval_selector.py --template writes a skeleton from clip_log.csv. label is 'good' (you would post it) or 'bad' (you would not).",
+  "transcripts": {},
+  "moments": []
+}
